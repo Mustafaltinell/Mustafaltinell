@@ -16,9 +16,9 @@ Software engineering student building backend services, AI integrations, and web
 ## Experience
 
 ### Nurol Teknoloji, Ankara
-**Candidate Engineer Internship Program** · July 2026 – Present
+**Candidate Engineer Internship Program** · Defense industry · July 2026 – Present
 
-I build backend, mobile and AI software for manufacturing and maintenance teams. The code is private, so here is what each project does and what I did.
+Nurol Teknoloji is a defense industry company. I build backend, mobile and AI software for manufacturing and maintenance teams. The code is private, so here is what each project does and what I did.
 
 #### TÜMAD Maintenance Backend
 `Java 21` `Spring Boot 3.5` `PostgreSQL` `Flyway` `Docker`
