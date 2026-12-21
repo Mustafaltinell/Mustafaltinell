@@ -1,26 +1,35 @@
 # Hi, I'm Mustafa Altınel 👋
 
-Software engineering student building backend services and mobile apps.
+Software engineering student building backend services, AI integrations, and web and mobile apps.
 
-**What I work with**
+## Tech stack
 
 | Area | Technologies |
 |---|---|
-| Backend | Java, Spring Boot, PostgreSQL, Python (Flask, Django), C# / ASP.NET Core |
-| Mobile | Kotlin (Android), Flutter, React Native |
-| Web | TypeScript, JavaScript, Vue |
-| AI tooling | Model Context Protocol (MCP) servers, Spring AI |
+| Backend | Java 21, Spring Boot, Spring Security, Spring Data JPA, Python |
+| AI | Model Context Protocol (MCP), RAG with pgvector, Spring AI, AWS Bedrock |
+| Data | PostgreSQL, Flyway |
+| Web and mobile | Vue 3, Pinia, React Native (Expo), TypeScript, JavaScript |
+| DevOps | Git, GitHub, GitHub Actions, Docker, AWS Console, CodeCommit, CodeBuild, ECR, EKS |
+| Testing | JUnit 5, Testcontainers, Playwright, Jest |
 
-**Selected projects**
+## Professional work
 
-- [MCP-Weather](https://github.com/Mustafaltinell/MCP-Weather): MCP server that gives AI assistants live weather data
-- [stjproje](https://github.com/Mustafaltinell/stjproje): Android banking app prototype in Kotlin
-- [VTWeb1](https://github.com/Mustafaltinell/VTWeb1): course registration REST API with ASP.NET Core and EF Core
-- [Kriptoloji](https://github.com/Mustafaltinell/Kriptoloji): client/server encryption demo (AES, DES, RSA, hybrid)
-- [BlockChain](https://github.com/Mustafaltinell/BlockChain): Proof of Work and Proof of Stake compared in Python
-- [EnvanterYonetimi](https://github.com/Mustafaltinell/EnvanterYonetimi): inventory REST API with Spring Boot
+The code is private, so here is what I worked on and what I learned.
 
-**Professional work (private repositories)**
+**AI assistant for company data**
+- Exposed production and quality data to an LLM through MCP tools (Python, Java, Spring Boot)
+- Moved from a local Ollama model to Qwen on AWS Bedrock for faster responses
+- Wrote question sets to test tool selection, pagination and multi-step queries
 
-- **Sensor monitoring platform:** shared backend for web and mobile (Spring Boot, PostgreSQL) and a mobile app (React Native, Expo, TypeScript)
-- **Production planning calendar:** replaces weekly Excel plans and keeps a full change history (Java backend)
+**Quality specification and inspection forms**
+- Built features across a Vue 3 frontend and a Spring Boot backend: specification lists, versioning, role-based permissions and PDF output
+- Learned how JWT and LDAP sign-in work together in a stateless service
+- Worked with feature branches and pull requests on AWS CodeCommit, in a project deployed through CodeBuild, ECR and EKS
+
+**Sensor monitoring platform**
+- One Spring Boot backend shared by web and mobile, with PostgreSQL and Flyway migrations
+- Mobile app with React Native, Expo and TypeScript
+
+**Production planning calendar**
+- Replaces weekly Excel plans and keeps the full history of every change
