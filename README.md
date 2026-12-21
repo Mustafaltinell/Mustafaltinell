@@ -17,10 +17,19 @@ Software engineering student building backend services, AI integrations, and web
 
 The code is private, so here is what I worked on and what I learned.
 
-**AI assistant for company data**
-- Exposed production and quality data to an LLM through MCP tools (Python, Java, Spring Boot)
-- Moved from a local Ollama model to Qwen on AWS Bedrock for faster responses
-- Wrote question sets to test tool selection, pagination and multi-step queries
+**MCP server for enterprise forms and reports** (Java 21, Spring Boot 4, MCP Java SDK)
+- Built a server that lets an LLM list, read and report on company form data through 50+ MCP tools, served over SSE
+- Designed each tool as a description, a JSON schema and a handler that maps arguments to DTOs and calls the service layer
+- Returned errors that list the valid enum values, so the model can correct its own call
+- Learned that what the model reads matters most: enums in the schema and concrete example calls worked better than long abstract rules
+
+**MCP client and tool-selection testing** (Python, MCP SDK, AWS Bedrock)
+- Wrote the client that connects a Qwen model to the MCP server and runs the multi-step tool-calling loop
+- Moved from a local Ollama model to AWS Bedrock for faster responses
+- Added a tool router that can narrow the catalog to the tools relevant to a question
+- Built a test setup with question sets, synthetic data, scoring and Excel reports, covering pagination and chained calls
+- Reached 498 correct tool selections out of 499 scored questions in one five-tool run on synthetic data
+- Learned to separate real model errors from bad test data, unclear questions and network failures
 
 **Quality specification and inspection forms**
 - Built features across a Vue 3 frontend and a Spring Boot backend: specification lists, versioning, role-based permissions and PDF output
