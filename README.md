@@ -21,3 +21,7 @@ Software engineering student building backend services, AI integrations, and web
 - **MCP server and LLM evaluation:** lets an AI model query company forms, tested with 5,600+ questions (Java, Python, AWS Bedrock)
 - **Production planning API:** replaces Excel plans and keeps every change (Spring Boot, Hibernate Envers)
 - **Quality platform:** specification and inspection screens (Vue 3, Spring Boot)
+
+**Software Engineering Summer Intern at Softtech** · 3 months
+
+- **Mobile banking app:** Android prototype with login, cards and money transfer with IBAN checks (Kotlin, [code](https://github.com/Mustafaltinell/mobile-banking-android))
